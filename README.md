@@ -15,7 +15,7 @@
 
 *Shipping real-world products from day one.*
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge)](https://tejajetti.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge)](https://tejajetti.me)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/teja-jetti)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sivatejajetti)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sivatejajetti@gmail.com)
